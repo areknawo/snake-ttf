@@ -39,3 +39,7 @@ python build.py
 `python test.py` plays 600 random games in a plain Python version of Snake and checks that the font shows the same board. It needs `hb-shape` from HarfBuzz (`brew install harfbuzz`).
 
 Inspired by [Geist Mono Highlight](https://geist-mono-highlight.vercel.app/).
+
+## License
+
+[MIT](LICENSE)
