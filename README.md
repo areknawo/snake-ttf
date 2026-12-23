@@ -11,7 +11,7 @@ Snake, played by a font. The page is a plain `<textarea>` with no JavaScript: Op
 
 ## Play
 
-Open `index.html` in Chrome or another Chromium browser. Safari and Firefox are untested.
+Play it at https://areknawo.github.io/snake-ttf/, or open `index.html`, in Chrome or another Chromium browser. Safari and Firefox are untested.
 
 - Type or hold **W, A, S, D** to move. The edges wrap around.
 - Other letters and digits write on the snake without moving it.
