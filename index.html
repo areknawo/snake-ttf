@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Snake in a font</title>
+<style>
+@font-face { font-family: Snake; src: url(snake.woff2) format("woff2"); }
+body { font: 16px/1.5 system-ui; max-width: 486px; margin: 2rem auto; padding: 0 1rem; }
+textarea {
+  font: 504px/1 Snake; width: 486px; height: 504px; padding: 0; border: 0;
+  white-space: pre; overflow: hidden; resize: none; caret-color: transparent; background: #111; color: #ddd;
+}
+textarea::placeholder { color: inherit; opacity: 1; }
+</style>
+<h1>Snake in a font</h1>
+<p id="help">Click the board and type or hold W, A, S, D. Other letters and digits write on the snake. Backspace rewinds. Enter starts a new game.</p>
+<textarea autofocus spellcheck="false" autocapitalize="off" autocomplete="off" placeholder="&#xE000;" aria-label="Snake" aria-describedby="help"></textarea>
+<p>There is no JavaScript on this page. The font plays the game.</p>
+</html>
